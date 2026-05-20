@@ -1,0 +1,6 @@
+{
+  "name": "Mashhur Olimlar Ensiklopediyasi",
+  "description": "Dunyoga mashhur va o'zbek allomalari, ularning kashfiyotlari, hayot yo'li hamda ilmiy merosi haqida interaktiv ensiklopediya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
